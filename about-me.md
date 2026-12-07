@@ -29,4 +29,4 @@
 
 ---
 
-相关文档：[我的写作风格](./writing%20style.md) · [返回首页](./README.md)
+相关文档：[我的写作风格](./writing%20style.md) · [知识库同步](./knowledge-base-sync.md) · [返回首页](./README.md)
