@@ -6,6 +6,8 @@
 
 - [关于我 (about-me.md)](./about-me.md)：简介、专业方向、工作方式与待补充信息。
 - [写作风格 (writing style.md)](./writing%20style.md)：输出结构、语气、格式与法律类内容专项要求。
+- [知识库同步 (knowledge-base-sync.md)](./knowledge-base-sync.md)：三端目录对应、同步原则、修改习惯与 ima 写入要点。
+- [协作与同步偏好 (collaboration-preferences.md)](./collaboration-preferences.md)：出站方向、差异清单流程、同步边界与写入注意事项。
 
 ## 使用方式
 
@@ -19,4 +21,4 @@ https://github.com/heiwhe520
 
 ---
 
-最后更新：2026-11-30
+最后更新：2026-12-08
