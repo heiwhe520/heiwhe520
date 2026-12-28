@@ -42,4 +42,4 @@
 
 ---
 
-相关文档：[关于我](./about-me.md) · [返回首页](./README.md)
+相关文档：[关于我](./about-me.md) · [知识库同步](./knowledge-base-sync.md) · [协作与同步偏好](./collaboration-preferences.md) · [返回首页](./README.md)
